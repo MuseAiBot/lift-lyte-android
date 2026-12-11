@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use lift-lyte-android, please cite it as below."
+type: software
+title: lift-lyte-android
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Lift Lyte - Android app."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/lift-lyte-android"
+url: "https://museaibot.github.io/lift-lyte-android/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
