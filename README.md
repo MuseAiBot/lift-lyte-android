@@ -2,7 +2,7 @@
 
 # lift-lyte-android
 
-![Lift Lyte Android](assets/hero.svg)
+
 > Lift Lyte - Android app.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
